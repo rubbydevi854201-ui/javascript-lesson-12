@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>Enter a number and click OK:</p>
+        <input id="id" type="number" min="100" max="300" required>
+        <button onclick ="myFunction()">OK</button>
+        <p>If the number is less then 100 or greater then 300 ,an error massage will be displayed.</p>
+        <p id="result"></p>
+        <script>
+            function myFunction(){
+                var inpobj =document.getElementById("id");
+                if (!ipobj.checkValidity()) {
+                    document.getElementById("result").innerHTML = inpobj.validationMassage;
+
+                } else {
+                    document.getElementById("result").innerHTML ="Input OK";
+                    
+                }
+            }
+        </script>
+            
+    </body>
+</html>
+
